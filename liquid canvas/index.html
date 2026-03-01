@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- =============================================
+       META & SEO
+       ============================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Liquid Canvas | Premium Bartending & Bar Services</title>
+  <meta name="description"
+    content="Liquid Canvas – Where luxury nightlife meets unforgettable events. Book your premium bar experience, private parties, and exclusive gatherings today." />
+  <meta name="keywords"
+    content="premium events, bar experience, nightlife, private events, luxury parties, cocktail bar" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍸</text></svg>" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Liquid Canvas | Premium Bartending & Bar Services" />
+  <meta property="og:description"
+    content="Where luxury nightlife meets unforgettable events. Book your exclusive experience today." />
+  <meta property="og:image" content="https://source.unsplash.com/1200x630/?nightclub,neon" />
+  <meta property="og:url" content="https://rakexperience.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- FIX: Preload hero background image so browser discovers it early → fixes LCP 6.2s -->
+  <link rel="preload" as="image" href="/imagesf/maing.webp" />
+
+  <!-- FIX: Non-render-blocking Google Fonts → fixes 790ms render-blocking -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap"
+      rel="stylesheet" />
+  </noscript>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+       NAVBAR
+       ============================================= -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner container">
+
+      <!-- Logo -->
+      <a href="#" class="navbar__logo">
+        <img src="trans logo.png" alt="Liquid Canvas Logo" class="logo-img" width="160" height="80" />
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="navbar__nav" role="navigation" aria-label="Primary navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#bar" class="nav-link">Bar Experience</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA + Hamburger -->
+      <div class="navbar__actions">
+        <a href="#contact" class="btn btn--glow" id="nav-book-btn">Book Now</a>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+          <span class="hamburger__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="mobile-nav-list" role="list">
+        <li><a href="#hero" class="mobile-nav-link" tabindex="-1">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" tabindex="-1">About</a></li>
+        <li><a href="#services" class="mobile-nav-link" tabindex="-1">Services</a></li>
+        <li><a href="#bar" class="mobile-nav-link" tabindex="-1">Bar Experience</a></li>
+        <li><a href="#gallery" class="mobile-nav-link" tabindex="-1">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link" tabindex="-1">Contact</a></li>
+        <li><a href="#contact" class="btn btn--glow mobile-cta" tabindex="-1">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FIX: Added <main> landmark — fixes Accessibility 99→100 -->
+  <main id="main-content">
+
+    <!-- =============================================
+         HERO — Fullscreen Section
+         ============================================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+
+      <!-- Ambient background blobs (CSS animated) -->
+      <div class="blobs" aria-hidden="true">
+        <div class="blob blob--pink"></div>
+        <div class="blob blob--blue"></div>
+        <div class="blob blob--purple"></div>
+      </div>
+
+      <!-- Hero content -->
+      <div class="hero__content container" data-parallax="0.3">
+        <p class="hero__eyebrow fade-up">Premium Bartending & Bar Services</p>
+        <h1 class="hero__title fade-up" id="hero-heading">
+          We Bring the Bar<br />
+          <span class="gradient-text">To&nbsp;You.</span>
+        </h1>
+        <p class="hero__subtitle fade-up">
+          Professional bartenders, signature cocktails & fire flair shows — crafted for your wedding, corporate event or
+          private party.
+        </p>
+        <div class="hero__ctas fade-up">
+          <a href="#contact" class="btn btn--glow btn--lg">Book Your Experience</a>
+          <a href="#services" class="btn btn--ghost btn--lg">Explore More</a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-indicator__line"></div>
+        <span>EXPLORE</span>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         ABOUT
+         ============================================= -->
+    <section class="about reveal-section" id="about" aria-labelledby="about-heading">
+      <div class="container about__inner">
+
+        <div class="about__visual reveal-child" aria-hidden="true">
+          <div class="about__img-frame">
+            <img src="https://images.unsplash.com/photo-1575444758702-4a6b9222336e?w=700&q=80&fm=webp&auto=format"
+              alt="Elegant bar with neon lighting" loading="lazy" width="700" height="500" />
+            <div class="about__img-glow"></div>
+          </div>
+          <div class="about__stat-pill">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Events Hosted</span>
+          </div>
+        </div>
+
+        <div class="about__text reveal-child">
+          <p class="section-label">Who We Are</p>
+          <h2 class="section-title" id="about-heading">
+            Crafted by Bartenders,<br /><em>Perfected for Your Event</em>
+          </h2>
+          <p class="body-text">
+            Liquid Canvas is a professional bartending service that comes to you. We bring expert mixologists, premium
+            spirits, and stunning flair performances directly to your event — so every pour is as memorable as the
+            occasion.
+          </p>
+          <p class="body-text">
+            From intimate private gatherings to grand corporate events and weddings, our team handles every detail of
+            your bar experience —
+            so you can live in the moment.
+          </p>
+          <a href="#services" class="btn btn--outline">Our Services &rarr;</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SERVICES
+         ============================================= -->
+    <section class="services reveal-section" id="services" aria-labelledby="services-heading">
+
+      <!-- Blurred party photo background -->
+      <div class="services__bg" aria-hidden="true"></div>
+
+      <!-- Decorative neon blobs -->
+      <div class="section-blob section-blob--blue" aria-hidden="true"></div>
+      <div class="section-blob section-blob--pink section-blob--bottom" aria-hidden="true"></div>
+
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="section-header">
+          <p class="section-label">What We Offer</p>
+          <h2 class="section-title" id="services-heading">What We Bring to Your Event</h2>
+          <p class="section-desc">Professional bar services tailored to your event, delivered at your venue.</p>
+        </div>
+
+        <ul class="services__grid" role="list">
+
+          <li class="service-card reveal-child glass-card" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">🎉</div>
+            <h3 class="service-card__title">Corporate and Private Parties</h3>
+            <p class="service-card__desc">
+              From brand launches and office events to birthdays and anniversaries — we bring a full professional bar
+              setup directly to your venue, complete with signature serves and expert staff.
+            </p>
+            <a href="#contact" class="service-card__link">Book now &rarr;</a>
+          </li>
+
+          <li class="service-card reveal-child glass-card" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">🍽️</div>
+            <h3 class="service-card__title">Catering</h3>
+            <p class="service-card__desc">
+              Full catering support for your event — from curated food menus to complete bar setups. We handle the
+              drinks and more so your guests are looked after all evening.
+            </p>
+            <a href="#contact" class="service-card__link">Enquire &rarr;</a>
+          </li>
+
+          <li class="service-card reveal-child glass-card" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">💒</div>
+            <h3 class="service-card__title">Weddings</h3>
+            <p class="service-card__desc">
+              Signature wedding cocktails, elegant mocktail stations, and seamless bar service for your reception — we
+              handle the drinks so you focus on the moment.
+            </p>
+            <a href="#contact" class="service-card__link">Plan Your Wedding &rarr;</a>
+          </li>
+
+          <li class="service-card reveal-child glass-card" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">🍸</div>
+            <h3 class="service-card__title">Flair Bartending Shows</h3>
+            <p class="service-card__desc">
+              Our fire flair bartenders put on a live performance while crafting your drinks — the perfect centrepiece
+              for any high-energy event.
+            </p>
+            <a href="#bar" class="service-card__link">Explore the Bar &rarr;</a>
+          </li>
+
+          <li class="service-card reveal-child glass-card" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">👑</div>
+            <h3 class="service-card__title">VIP Packages</h3>
+            <p class="service-card__desc">
+              Custom-designed drink menus for your event — from zero-proof mocktail stations to premium cocktail bars,
+              built around your theme and guest count.
+            </p>
+            <a href="#contact" class="service-card__link">Get VIP Access &rarr;</a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         BAR EXPERIENCE
+         ============================================= -->
+    <section class="bar-exp reveal-section" id="bar" aria-labelledby="bar-heading">
+
+      <div class="bar-exp__bg" aria-hidden="true"></div>
+
+      <div class="section-blob section-blob--pink" aria-hidden="true"></div>
+      <div class="section-blob section-blob--blue section-blob--bottom-right" aria-hidden="true"></div>
+
+      <div class="container bar-exp__layout">
+
+        <div class="bar-exp__header reveal-child">
+          <p class="section-label">Our Signature Drinks</p>
+          <h2 class="section-title" id="bar-heading">
+            Sip in Style, <em>Savour Every Drop</em>
+          </h2>
+          <p class="section-desc">
+            Master mixologists, rare spirits, and neon-lit signature series —
+            the bar at Liquid Canvas is a destination in its own right.
+          </p>
+        </div>
+
+        <!-- ROW 1: MOCKTAILS -->
+        <div class="drink-row" aria-label="Mocktails">
+          <div class="drink-row__header">
+            <span class="drink-row__label drink-row__label--mock">
+              <span class="drink-row__emoji" aria-hidden="true">&#127945;</span>
+              Mocktails -
+            </span>
+            <span class="drink-row__hint" aria-hidden="true">Swipe to explore</span>
+          </div>
+
+          <div class="drink-carousel">
+            <button type="button" class="scroll-btn scroll-btn--left" aria-label="Scroll left">‹</button>
+
+            <div class="drink-scroll drink-scroll--mock" role="list" data-drag="true">
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/mock1.jpg" alt="Lychee Margarita Mocktail" loading="lazy" width="320"
+                    height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Lychee Margarita Mocktail</h3>
+                  <p class="dcard__ingredients">Lychee &middot; Passion fruit &middot; Chilli rim</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/mock2.jpg" alt="Blue Lagoon" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Blue Lagoon</h3>
+                  <p class="dcard__ingredients">Butterfly pea &middot; Rose &middot; Mint</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=320&q=75&fm=webp&auto=format"
+                    alt="Azure Dream mocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Azure Dream</h3>
+                  <p class="dcard__ingredients">Lychee &middot; Coconut &middot; Blue spirulina</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=320&q=75&fm=webp&auto=format"
+                    alt="Rose Garden mocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Rose Garden</h3>
+                  <p class="dcard__ingredients">Hibiscus &middot; Pomegranate &middot; Lime</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=320&q=75&fm=webp&auto=format"
+                    alt="Citrus Fizz mocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Citrus Fizz</h3>
+                  <p class="dcard__ingredients">Orange &middot; Yuzu &middot; Ginger beer</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=320&q=75&fm=webp&auto=format"
+                    alt="Tropical Bliss mocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Tropical Bliss</h3>
+                  <p class="dcard__ingredients">Guava &middot; Pineapple &middot; Turmeric</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/mock3.jpg" alt="Blueberry mojito" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Blueberry mojito</h3>
+                  <p class="dcard__ingredients">Blueberry &middot; Mint &middot; Lime</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--mock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/mock4.jpg" alt="Watermelon Peach mocktail" loading="lazy" width="320"
+                    height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Watermelon Peach</h3>
+                  <p class="dcard__ingredients">Cucumber &middot; Matcha &middot; Aloe vera</p>
+                </div>
+              </article>
+
+            </div><!-- /.drink-scroll -->
+
+            <button type="button" class="scroll-btn scroll-btn--right" aria-label="Scroll right">›</button>
+          </div><!-- /.drink-carousel -->
+        </div><!-- /.drink-row -->
+
+
+        <!-- ROW 2: COCKTAILS -->
+        <div class="drink-row" aria-label="Cocktails">
+          <div class="drink-row__header">
+            <span class="drink-row__label drink-row__label--cock">
+              <span class="drink-row__emoji" aria-hidden="true">&#127864;</span>
+              Cocktails -
+            </span>
+            <span class="drink-row__hint" aria-hidden="true">Swipe to explore</span>
+          </div>
+
+          <div class="drink-carousel">
+            <button type="button" class="scroll-btn scroll-btn--left" aria-label="Scroll left">‹</button>
+
+            <div class="drink-scroll drink-scroll--cock" role="list" data-drag="true">
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=320&q=75&fm=webp&auto=format"
+                    alt="Electric Violet cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Electric Violet</h3>
+                  <p class="dcard__ingredients">Gin &middot; Elderflower &middot; Blue curacao</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/ct1.jpg" alt="Summer cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Summer cocktail</h3>
+                  <p class="dcard__ingredients">Vodka &middot; Lemon &middot; Mint</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=320&q=75&fm=webp&auto=format"
+                    alt="Neon Ghost cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Neon Ghost</h3>
+                  <p class="dcard__ingredients">Vodka &middot; Lychee &middot; White mist</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1470338745628-171cf53de3a8?w=320&q=75&fm=webp&auto=format"
+                    alt="Dark Matter cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Dark Matter</h3>
+                  <p class="dcard__ingredients">Rum &middot; Cold brew &middot; Activated charcoal</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/ct2.jpg" alt="Retro cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Retro</h3>
+                  <p class="dcard__ingredients">Gin &middot; Orange &middot; Cucumber</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/ct3.jpg" alt="Barbie-Pink Cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Barbie-Pink</h3>
+                  <p class="dcard__ingredients">Vodka &middot; Strawberry &middot; Rose water</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?w=320&q=75&fm=webp&auto=format"
+                    alt="Indigo Night cocktail" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Indigo Night</h3>
+                  <p class="dcard__ingredients">Gin &middot; Blueberry &middot; Creme de violette</p>
+                </div>
+              </article>
+
+              <article class="dcard dcard--cock" role="listitem" tabindex="0">
+                <div class="dcard__img">
+                  <img src="/imagesf/ct4.jpg" alt="Aperitivo Lemonade" loading="lazy" width="320" height="220" />
+                  <div class="dcard__overlay" aria-hidden="true"></div>
+                </div>
+                <div class="dcard__body">
+                  <h3 class="dcard__name">Aperitivo Lemonade</h3>
+                  <p class="dcard__ingredients">Vodka &middot; Lemon &middot; Sparkling water</p>
+                </div>
+              </article>
+
+            </div><!-- /.drink-scroll -->
+
+            <button type="button" class="scroll-btn scroll-btn--right" aria-label="Scroll right">›</button>
+          </div><!-- /.drink-carousel -->
+        </div><!-- /.drink-row -->
+
+        <!-- CTA row -->
+        <div class="bar-exp__cta-row reveal-child">
+          <div class="bar-exp__stats">
+            <div class="bar-mini-stat">
+              <span class="bar-mini-stat__num gradient-text">30+</span>
+              <span class="bar-mini-stat__label">Cocktails &amp; Mocktails</span>
+            </div>
+            <div class="bar-mini-stat">
+              <span class="bar-mini-stat__num gradient-text">10</span>
+              <span class="bar-mini-stat__label">Expert Bartenders</span>
+            </div>
+            <div class="bar-mini-stat">
+              <span class="bar-mini-stat__num gradient-text">7</span>
+              <span class="bar-mini-stat__label">Days a Week</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--glow btn--lg">Reserve Your Experience &rarr;</a>
+        </div>
+
+      </div><!-- /.container -->
+    </section>
+
+
+    <!-- =============================================
+         GALLERY
+         ============================================= -->
+    <section class="gallery reveal-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">The Vibe</p>
+          <h2 class="section-title" id="gallery-heading">Liquid Canvas at Work</h2>
+          <p class="section-desc">From corporate events to wedding receptions — a glimpse of what we bring to your
+            event.</p>
+        </div>
+
+        <div class="gallery__grid" role="list" aria-label="Venue gallery">
+
+          <div class="gallery__item gallery__item--tall reveal-child" role="listitem">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=75&fm=webp&auto=format"
+              alt="Dance floor with neon lights" loading="lazy" width="600" height="900" />
+            <div class="gallery__overlay"><span>The Floor</span></div>
+          </div>
+
+          <div class="gallery__item reveal-child" role="listitem">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=75&fm=webp&auto=format"
+              alt="DJ set with crowd" loading="lazy" width="600" height="450" />
+            <div class="gallery__overlay"><span>The Beats</span></div>
+          </div>
+
+          <div class="gallery__item reveal-child" role="listitem">
+            <img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?w=600&q=75&fm=webp&auto=format"
+              alt="VIP lounge area" loading="lazy" width="600" height="450" />
+            <div class="gallery__overlay"><span>VIP Lounge</span></div>
+          </div>
+
+          <div class="gallery__item gallery__item--wide reveal-child" role="listitem">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=75&fm=webp&auto=format"
+              alt="Cocktails at the bar" loading="lazy" width="900" height="450" />
+            <div class="gallery__overlay"><span>The Bar</span></div>
+          </div>
+
+          <div class="gallery__item reveal-child" role="listitem">
+            <img src="https://images.unsplash.com/photo-1429514513361-8fa32282fd5f?w=600&q=75&fm=webp&auto=format"
+              alt="Event party atmosphere" loading="lazy" width="600" height="450" />
+            <div class="gallery__overlay"><span>The Night</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         STATS STRIP
+         ============================================= -->
+    <section class="stats reveal-section" aria-label="Key statistics">
+      <div class="container stats__inner">
+
+        <div class="stat-item reveal-child">
+          <span class="stat-item__num neon-text" data-count="50">0</span><span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">Events Hosted</p>
+        </div>
+
+        <div class="stat-divider" aria-hidden="true"></div>
+
+        <div class="stat-item reveal-child">
+          <span class="stat-item__num neon-text" data-count="5">0</span><span class="stat-item__suffix">K+</span>
+          <p class="stat-item__label">Happy Guests</p>
+        </div>
+
+        <div class="stat-divider" aria-hidden="true"></div>
+
+        <div class="stat-item reveal-child">
+          <span class="stat-item__num neon-text" data-count="30">0</span><span class="stat-item__suffix">+</span>
+          <p class="stat-item__label">Cocktails On Menu</p>
+        </div>
+
+        <div class="stat-divider" aria-hidden="true"></div>
+
+        <div class="stat-item reveal-child">
+          <span class="stat-item__num neon-text" data-count="4.5">0</span><span class="stat-item__suffix">★</span>
+          <p class="stat-item__label">Average Rating</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         TESTIMONIALS
+         ============================================= -->
+    <section class="testimonials reveal-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">What Our Clients Say</p>
+          <h2 class="section-title" id="testimonials-heading">Real Nights, Real Reviews</h2>
+        </div>
+
+        <div class="testimonials__track" role="list">
+
+          <div class="testimonial-card glass-card reveal-child" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "The bartenders at Liquid Canvas made our wedding reception extraordinary. Every guest was raving about
+              the cocktails all night."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">S</div>
+              <div>
+                <cite class="testimonial-card__name">Sophia R.</cite>
+                <span class="testimonial-card__event">Wedding Reception</span>
+              </div>
+            </footer>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-child" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "We hired them for our company launch and the flair show completely stole the evening. Professional,
+              punctual and talented."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar testimonial-card__avatar--blue" aria-hidden="true">M</div>
+              <div>
+                <cite class="testimonial-card__name">Marcus T.</cite>
+                <span class="testimonial-card__event">Corporate Launch</span>
+              </div>
+            </footer>
+          </div>
+
+          <div class="testimonial-card glass-card reveal-child" role="listitem">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "The mocktail station they set up for our private party was stunning. Guests couldn't stop talking about
+              it. Will book again.""
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar testimonial-card__avatar--purple" aria-hidden="true">A</div>
+              <div>
+                <cite class="testimonial-card__name">Aisha K.</cite>
+                <span class="testimonial-card__event">Private Party</span>
+              </div>
+            </footer>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         CONTACT / BOOKING
+         ============================================= -->
+    <!-- <section class="contact reveal-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-blob section-blob--pink section-blob--bottom" aria-hidden="true"></div>
+      <div class="section-blob section-blob--blue section-blob--bottom-right" aria-hidden="true"></div>
+
+      <div class="container contact__inner">
+
+        <div class="contact__info reveal-child">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title" id="contact-heading">
+            Ready to Book<br /><span class="gradient-text">Your Bar?</span>
+          </h2>
+          <p class="body-text">
+           Whether it's a wedding, corporate event, or private party — tell us about your event and our team will get back to you within 24 hours to discuss your custom bar package.
+          </p>
+
+          <ul class="contact__details" role="list">
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">📍</span>
+              <span>
+                Peenya Industrial Area,<br>
+                Near Modern Bread Factory,<br>
+                Bengaluru, Karnataka – 560058
+              </span>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">📞</span>
+              <a href="tel:+917204839429" class="contact__link">+91 72048 39429</a>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">✉️</span>
+              <a href="mailto:Liquidcanvas.06@gmail.com" class="contact__link">Liquidcanvas.06@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form glass-card reveal-child" id="contact-form" novalidate
+          aria-label="Booking enquiry form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="Your name" autocomplete="name"
+                required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com"
+                autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone (optional)</label>
+              <input class="form-input" type="tel" id="phone" name="phone" placeholder="+91 00000 00000"
+                autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="event-type">Event Type</label>
+              <select class="form-input form-select" id="event-type" name="event-type" required>
+                <option value="" disabled selected>Select event type</option>
+                <option value="birthday">Birthday / Celebration</option>
+                <option value="corporate">Corporate Event</option>
+                <option value="vip">VIP Night Out</option>
+                <option value="bar">Bar Reservation</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="date">Preferred Date</label>
+            <input class="form-input" type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Tell Us About Your Night</label>
+            <textarea class="form-input form-textarea" id="message" name="message"
+              placeholder="Guest count, theme, special requests..." rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--glow btn--full" id="submit-btn">
+            <span class="btn-text">Send Enquiry</span>
+            <span class="btn-icon" aria-hidden="true">→</span>
+          </button>
+
+          <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+            <span aria-hidden="true">🎉</span> Thank you! Our team will call you within 24 hours to discuss your event.
+          </div>
+        </form>
+
+      </div>
+    </section> -->
+    <!-- =============================================
+         CONTACT / BOOKING
+         ============================================= -->
+    <section class="contact reveal-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-blob section-blob--pink section-blob--bottom" aria-hidden="true"></div>
+      <div class="section-blob section-blob--blue section-blob--bottom-right" aria-hidden="true"></div>
+
+      <div class="container contact__inner">
+
+        <div class="contact__info reveal-child">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title" id="contact-heading">
+            Ready to Book<br /><span class="gradient-text">Your Bar?</span>
+          </h2>
+          <p class="body-text">
+            Whether it's a wedding, corporate event, or private party — tell us about your event and our team will get
+            back to you within 24 hours to discuss your custom bar package.
+          </p>
+
+          <!-- Direct contact buttons -->
+          <div class="contact__actions">
+            <a href="tel:+917204839429" class="btn btn--glow btn--lg contact__action-btn">
+              <span aria-hidden="true">📞</span> Call Us Now
+            </a>
+            <a href="https://wa.me/917204839429?text=Hi%20Liquid%20Canvas!%20I%27d%20like%20to%20book%20your%20bar%20services%20for%20my%20event."
+              target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg contact__action-btn">
+              <span aria-hidden="true">💬</span> WhatsApp Us
+            </a>
+            <a href="mailto:Liquidcanvas.06@gmail.com?subject=Bar%20Service%20Booking%20Enquiry&body=Hi%20Liquid%20Canvas%2C%0A%0AI%27d%20like%20to%20enquire%20about%20your%20bar%20services%20for%20my%20event.%0A%0AEvent%20Type%3A%20%0AApprox%20Guest%20Count%3A%20%0AEvent%20Date%3A%20%0AMessage%3A%20"
+              class="btn btn--outline btn--lg contact__action-btn">
+              <span aria-hidden="true">✉️</span> Email Us
+            </a>
+          </div>
+
+          <ul class="contact__details" role="list">
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">📍</span>
+              <span>
+                Peenya Industrial Area,<br>
+                Near Modern Bread Factory,<br>
+                Bengaluru, Karnataka – 560058
+              </span>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">📞</span>
+              <a href="tel:+917204839429" class="contact__link">+91 72048 39429</a>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">✉️</span>
+              <a href="mailto:Liquidcanvas.06@gmail.com" class="contact__link">Liquidcanvas.06@gmail.com</a>
+            </li>
+            <li class="contact__detail">
+              <span class="contact__detail-icon" aria-hidden="true">🕐</span>
+              <span>Available 24 / 7 — All Days, All Events</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form glass-card reveal-child" id="contact-form" novalidate
+          aria-label="Booking enquiry form">
+
+          <p class="form-intro">Or fill in your details and we'll call you back within 24 hours.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="Your name" autocomplete="name"
+                required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com"
+                autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input class="form-input" type="tel" id="phone" name="phone" placeholder="+91 00000 00000"
+                autocomplete="tel" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="event-type">Event Type</label>
+              <select class="form-input form-select" id="event-type" name="event-type" required>
+                <option value="" disabled selected>Select event type</option>
+                <option value="wedding">Wedding</option>
+                <option value="corporate">Corporate Event</option>
+                <option value="private">Private Party</option>
+                <option value="flair">Flair Show</option>
+                <option value="catering">Catering</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Tell Us About Your Event</label>
+            <textarea class="form-input form-textarea" id="message" name="message"
+              placeholder="Guest count, event location, special requests..." rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--glow btn--full" id="submit-btn">
+            <span class="btn-text">Request a Callback</span>
+            <span class="btn-icon" aria-hidden="true">→</span>
+          </button>
+
+          <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+            <span aria-hidden="true">🎉</span> Thank you! Our team will call you within 24 hours to discuss your event.
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main><!-- /#main-content -->
+
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo footer-logo" aria-label="Liquid Canvas Home">
+          <span class="logo-text">Liquid Canvas</span><span class="logo-dot">.</span>
+        </a>
+        <p class="footer__tagline">Professional bartending, brought to your event.</p>
+        <div class="footer__socials" role="list" aria-label="Social media links">
+          <a href="https://www.instagram.com/liquid_canvas786/" class="social-link" aria-label="Instagram"
+            role="listitem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/917204839429" target="_blank" rel="noopener noreferrer" class="social-link"
+            aria-label="WhatsApp" role="listitem">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer navigation">
+        <div class="footer__col">
+          <h3 class="footer__col-title">Navigate</h3>
+          <ul role="list">
+            <li><a href="#hero" class="footer__link">Home</a></li>
+            <li><a href="#about" class="footer__link">About</a></li>
+            <li><a href="#services" class="footer__link">Services</a></li>
+            <li><a href="#bar" class="footer__link">Bar Experience</a></li>
+            <li><a href="#gallery" class="footer__link">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__col-title">Services</h3>
+          <ul role="list">
+            <li><a href="#contact" class="footer__link">Corporate and Private Events</a></li>
+            <li><a href="#contact" class="footer__link">VIP Packages</a></li>
+            <li><a href="#bar" class="footer__link">Bar Experience</a></li>
+            <li><a href="#contact" class="footer__link">Wedding Packages</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__col-title">Hours</h3>
+          <ul role="list" class="hours-list">
+            <li><span>Available</span><span>24 / 7</span></li>
+            <li><span>All Days</span><span>365 Days</span></li>
+            <li><span>Book Anytime</span><span>We Come to You</span></li>
+          </ul>
+        </div>
+      </nav>
+
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 Liquid Canvas Experience. All rights reserved.</p>
+        <p>
+          <a href="#" class="footer__link">Privacy Policy</a>
+          &mdash;
+          <a href="#" class="footer__link">Terms &amp; Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+
+</body>
+
+</html>
